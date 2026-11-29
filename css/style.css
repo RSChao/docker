@@ -776,3 +776,13 @@ h1 {
     margin-top: 35px;
     font-size: 14px;
 }
+
+/* CARRUSEL: flechas en los laterales, fuera de la tarjeta */
+.carrusel-flechas {
+	padding: 0 5rem;
+}
+
+.carrusel-flechas .carousel-control-prev,
+.carrusel-flechas .carousel-control-next {
+	width: 3rem;
+}
