@@ -660,3 +660,119 @@ h1 {
     background-color: #0069df;
     color: white;
 }
+
+
+/* CABECERA DE POLÍTICA DE PRIVACIDAD */
+.header-privacidad {
+    background-image: none;
+    background-color: #05285a;
+    min-height: 230px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* CONTENIDO DE POLÍTICA DE PRIVACIDAD */
+.contenido-privacidad {
+    background-color: white;
+    padding: 55px 8%;
+    min-height: 700px;
+    color: #222;
+}
+
+/* TÍTULO PRINCIPAL */
+.contenido-privacidad h2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #05285a;
+    margin-bottom: 20px;
+}
+
+/* APARTADOS */
+.contenido-privacidad h3 {
+    font-size: 21px;
+    font-weight: 700;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+/* PÁRRAFOS */
+.contenido-privacidad p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+/* ENLACES */
+.contenido-privacidad a {
+    color: #0177ff;
+    text-decoration: none;
+}
+
+.contenido-privacidad a:hover {
+    text-decoration: underline;
+}
+
+/* FECHA DE ACTUALIZACIÓN */
+.contenido-privacidad .fecha-privacidad {
+    margin-top: 35px;
+    font-size: 14px;
+}
+
+
+/* CABECERA DE TÉRMINOS DE USO */
+.header-terminos {
+    background-image: none;
+    background-color: #05285a;
+    min-height: 230px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* CONTENIDO DE TÉRMINOS DE USO */
+.contenido-terminos {
+    background-color: white;
+    padding: 55px 8%;
+    min-height: 700px;
+    color: #222;
+}
+
+/* TÍTULO PRINCIPAL */
+.contenido-terminos h2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #05285a;
+    margin-bottom: 20px;
+}
+
+/* APARTADOS */
+.contenido-terminos h3 {
+    font-size: 21px;
+    font-weight: 700;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+/* PÁRRAFOS */
+.contenido-terminos p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+/* ENLACES */
+.contenido-terminos a {
+    color: #0177ff;
+    text-decoration: none;
+}
+
+.contenido-terminos a:hover {
+    text-decoration: underline;
+}
+
+/* FECHA DE ACTUALIZACIÓN */
+.contenido-terminos .fecha-terminos {
+    margin-top: 35px;
+    font-size: 14px;
+}
